@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "G3N+AlMwRqk=",
+  "success": true,
+  "projectFilePath": "D:\\Code\\`Prac\\ai\\transcriber\\WhisperApi\\WhisperApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Peyman\\.nuget\\packages\\communitytoolkit.highperformance\\8.4.0\\communitytoolkit.highperformance.8.4.0.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\csnakes.runtime\\1.2.1\\csnakes.runtime.1.2.1.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.0\\microsoft.aspnetcore.openapi.10.0.0.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\microsoft.extensions.apidescription.server\\6.0.5\\microsoft.extensions.apidescription.server.6.0.5.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\python\\3.12.4\\python.3.12.4.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\swashbuckle.aspnetcore\\6.6.2\\swashbuckle.aspnetcore.6.6.2.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\swashbuckle.aspnetcore.swagger\\6.6.2\\swashbuckle.aspnetcore.swagger.6.6.2.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\swashbuckle.aspnetcore.swaggergen\\6.6.2\\swashbuckle.aspnetcore.swaggergen.6.6.2.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\swashbuckle.aspnetcore.swaggerui\\6.6.2\\swashbuckle.aspnetcore.swaggerui.6.6.2.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\system.numerics.tensors\\9.0.7\\system.numerics.tensors.9.0.7.nupkg.sha512",
+    "C:\\Users\\Peyman\\.nuget\\packages\\zstdsharp.port\\0.8.6\\zstdsharp.port.0.8.6.nupkg.sha512"
+  ],
+  "logs": []
+}
