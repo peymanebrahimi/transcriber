@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("WhisperApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+959e116023e691279fa9d9edb856f7c123b00255")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19c4628b17a244bf0b57a25bf25d402f5b747b6a")]
 [assembly: System.Reflection.AssemblyProductAttribute("WhisperApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("WhisperApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
