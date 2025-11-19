@@ -6,10 +6,10 @@
     <EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
   </PropertyGroup>
   <ItemGroup>
-    <AdditionalFiles Include="Python/transcriber.py" SourceItemType="Python">
+    <AdditionalFiles Include="app/transcriber.py" SourceItemType="Python">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </AdditionalFiles>
-    <AdditionalFiles Include="Python/loader.py" SourceItemType="Python">
+    <AdditionalFiles Include="app/loader.py" SourceItemType="Python">
       <CopyToOutputDirectory>Always</CopyToOutputDirectory>
     </AdditionalFiles>
   </ItemGroup>
