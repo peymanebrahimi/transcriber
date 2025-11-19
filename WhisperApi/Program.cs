@@ -13,8 +13,9 @@ pythonBuilder
     .WithHome(home)
     //.WithVirtualEnvironment(venv)
     .FromNuGet("3.12.4")
-    .FromEnvironmentVariable("Python3_ROOT_DIR", "3.12");
-    // .FromRedistributable();
+    // .FromEnvironmentVariable("Python3_ROOT_DIR", "3.12")
+    // .FromRedistributable()
+    ;
 
 // configure whispersetting from appsettings.json
 builder.Services.Configure<WhisperSetting>(builder.Configuration.GetSection("WhisperSetting"));
