@@ -11,7 +11,7 @@ public class TranscribeController(PyObject model, ITranscriber transcriber) : Co
     private readonly string _uploadPath = "/tmp/uploads";
 
     [HttpPost("upload")]
-    public async Task<IActionResult> Post([FromForm] IFormFile videoFile)
+    public async Task<IActionResult> Post(IFormFile videoFile)
     {
         if (videoFile == null || videoFile.Length == 0)
         {

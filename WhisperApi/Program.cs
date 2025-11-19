@@ -7,13 +7,13 @@ var builder = WebApplication.CreateBuilder(args);
 // Configure Python runtime
 var pythonBuilder = builder.Services.WithPython();
 var home = Path.Join(Environment.CurrentDirectory, "Python");
-// var venv = Path.Join(home, ".venv");
+var venv = Path.Join(home, ".venv");
 
 pythonBuilder
     .WithHome(home)
-    //.WithVirtualEnvironment(venv)
+    .WithVirtualEnvironment(venv)
     .FromNuGet("3.12.4")
-    // .FromEnvironmentVariable("Python3_ROOT_DIR", "3.12")
+    .FromEnvironmentVariable("Python3_ROOT_DIR", "3.12")
     // .FromRedistributable()
     ;
 

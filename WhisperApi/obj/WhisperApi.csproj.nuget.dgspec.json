@@ -1,23 +1,25 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Code\\`Prac\\ai\\transcriber\\WhisperApi\\WhisperApi.csproj": {}
+    "D:\\SourceGit\\transcriber\\WhisperApi\\WhisperApi.csproj": {}
   },
   "projects": {
-    "D:\\Code\\`Prac\\ai\\transcriber\\WhisperApi\\WhisperApi.csproj": {
+    "D:\\SourceGit\\transcriber\\WhisperApi\\WhisperApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Code\\`Prac\\ai\\transcriber\\WhisperApi\\WhisperApi.csproj",
+        "projectUniqueName": "D:\\SourceGit\\transcriber\\WhisperApi\\WhisperApi.csproj",
         "projectName": "WhisperApi",
-        "projectPath": "D:\\Code\\`Prac\\ai\\transcriber\\WhisperApi\\WhisperApi.csproj",
-        "packagesPath": "C:\\Users\\Peyman\\.nuget\\packages\\",
-        "outputPath": "D:\\Code\\`Prac\\ai\\transcriber\\WhisperApi\\obj\\",
+        "projectPath": "D:\\SourceGit\\transcriber\\WhisperApi\\WhisperApi.csproj",
+        "packagesPath": "C:\\Users\\P.Ebrahimi\\.nuget\\packages\\",
+        "outputPath": "D:\\SourceGit\\transcriber\\WhisperApi\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
+          "d:\\Program Files\\DevExpress 22.2\\Components\\Offline Packages",
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Peyman\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\P.Ebrahimi\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\DevExpress 22.2.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -26,6 +28,8 @@
         ],
         "sources": {
           "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Users\\P.Ebrahimi\\Desktop\\Dotnet SDK\\Dotnet SDK": {},
+          "http://docker.alborzdco.repo/artifactory/api/nuget/v3/nuget": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {

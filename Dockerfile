@@ -29,6 +29,7 @@ WORKDIR /opt/py
 # Install faster-whisper (efficient CPU LLM) and dependencies.
 # Uses BuildKit pip cache to speed up rebuilds and minimizes final image size.
 COPY WhisperApi/Python/requirements.txt .
+
 RUN --mount=type=cache,target=/root/.cache/pip \
     python -m pip install --no-cache-dir -r requirements.txt
 
@@ -51,6 +52,10 @@ RUN --mount=type=cache,target=/root/.nuget/packages \
 COPY WhisperApi/ WhisperApi/
 RUN --mount=type=cache,target=/root/.nuget/packages \
     dotnet publish WhisperApi/WhisperApi.csproj -c Release -o /app/publish
+
+RUN dotnet tool install --global CSnakes.Stage
+ENV PATH="/root/.dotnet/tools:${PATH}"
+RUN setup-python --python 3.12 --venv /app/venv --pip-requirements WhisperApi/Python/requirements.txt --verbose
 
 ############################
 # Stage 4: Final Runtime (ASP.NET + Python + ffmpeg)
@@ -76,6 +81,9 @@ COPY --from=build /app/publish .
 # Ensure the files are present in the final image's working directory structure.
 COPY --from=pydeps /opt/py/loader.py /app/Python/
 COPY --from=pydeps /opt/py/transcriber.py /app/Python/
+
+COPY --from=build /root/.config/CSnakes /home/app/.config/CSnakes
+COPY --from=build /app/venv /app/venv
 
 # Set environment for optimal Python and .NET runtime behavior.
 # The PATH should already be correct for /usr/local/bin, where Python executables reside.
