@@ -6,8 +6,8 @@ var builder = WebApplication.CreateBuilder(args);
 
 // Configure Python runtime
 var pythonBuilder = builder.Services.WithPython();
-var home = Path.Join(Environment.CurrentDirectory, "Python");
-var venv = Path.Join(home, ".venv");
+var home = Path.Join(Environment.CurrentDirectory, "app");
+var venv = Path.Join(home, "venv");
 
 pythonBuilder
     .WithHome(home)
